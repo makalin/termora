@@ -1,0 +1,15 @@
+[package]
+name = "termora"
+version = "0.1.0"
+edition = "2021"
+description = "Ultra-fast terminal web fetcher for text-first extraction and image discovery."
+license = "MIT"
+repository = "https://github.com/makalin/termora"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+reqwest = { version = "0.12", features = ["blocking", "gzip", "brotli", "deflate", "rustls-tls"] }
+scraper = "0.18"
+url = "2.5"
+mime_guess = "2.0"
+anyhow = "1.0"
